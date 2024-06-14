@@ -10,7 +10,7 @@ contract SimpleSwap {
      *
      *  The contract has an initial balance of 1 WETH.
      *  The challenge is to swap any amount of WETH for USDC token using the `swap` function
-     *  from USDC/WETH pool and a slippage of 0.3%.
+     *  from USDC/WETH pool.
      *
      */
     function performSwap(address pool, address weth, address usdc) public {
